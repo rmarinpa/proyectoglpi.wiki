@@ -26,3 +26,8 @@ Para poder hacer la migración, debemos comprarar los datos e insertarlas en las
 Un ejemplo sería, la columna "description" de la ticketera antigua con "content" de GLPI ambos cumplen con la función de almacenar la descripción del tickets.
 
 Al preparar toda las columnas con la data correspondiente, procederemos a subir el archivo CSV a una pagina convertidor de lenguaje SQL.
+
+
+
+
+
