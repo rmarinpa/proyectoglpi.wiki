@@ -43,5 +43,7 @@ Ahora, procederemos a configurar el nombre de la tabla, en este caso sería la t
 
 ![](https://i.imgur.com/8kESTNg.jpg)
 
+Procederemos a crear el script, con el botón de CSV to SQL insert.
 
+![](https://i.imgur.com/ruTawV4.jpg)
 ***
