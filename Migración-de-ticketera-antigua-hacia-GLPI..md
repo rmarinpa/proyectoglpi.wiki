@@ -1,8 +1,9 @@
+***
 Para poder realizar una migración de la ticketera antigua a GLPI, debemos tener en cuenta la estructura de la base de datos de ambas. Tener en cuenta que no son los mismos datos, así que se debe moldear acorde a GLPI.
 
 Debemos entrar con las credenciales del hosting, y entrar al PhpMyAdmin de la ticketera antigua, para extraer la data de los tickets.
 
-https://imgur.com/TUZyad1
+![](https://i.imgur.com/TUZyad1.jpg)
 
 Nos mostrará toda las bases de datos existentes, en el hosting.
 
@@ -11,6 +12,8 @@ Seleccionamos la base de datos de la ticketera antigua.
 Ahora, nos dirigimos a las tablas de generación de tickets.
 
 Ingresar en la tabla y exportar en formato CSV MS Office, con formato de exportación personalizado. Nos dirigimos al apartado de "Opciones específicas al formato" y le hacemos un check a "Poner los nombres de campo en la primera fila.
+
+![](https://i.imgur.com/4Emr5nw.jpg)
 
 Se exportará toda la data en formato CSV, 
 
@@ -32,12 +35,13 @@ http://www.convertcsv.com/csv-to-sql.htm
 
 Al momento de guardar el Excel con la data ya moldeada, la procederemos a subir, dando en el botón de seleccionar archivo.
 
+![](https://image.ibb.co/fSyTLb/csvconvert.jpg)
+
 >  En la caja de texto, mostrará la base de datos, con sus columnas y filas correspondientes.
 
+Ahora, procederemos a configurar el nombre de la tabla, en este caso sería la tabla "glpi_tickets", en la caja de texto llamada "Schema table". Además, destildaremos la casilla de create table, ya que, existe la tabla en GLPI.
 
-![](https://imgur.com/0XPJ8nO)
+![](https://i.imgur.com/8kESTNg.jpg)
 
 
-![](<blockquote class="imgur-embed-pub" lang="en" data-id="0XPJ8nO"><a href="//imgur.com/0XPJ8nO">View post on imgur.com</a></blockquote><script async src="//s.imgur.com/min/embed.js" charset="utf-8"></script>)
-
-`<blockquote class="imgur-embed-pub" lang="en" data-id="0XPJ8nO"><a href="//imgur.com/0XPJ8nO">View post on imgur.com</a></blockquote><script async src="//s.imgur.com/min/embed.js" charset="utf-8"></script>`
+***
