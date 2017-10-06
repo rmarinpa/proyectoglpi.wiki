@@ -38,4 +38,6 @@ Al momento de guardar el Excel con la data ya moldeada, la procederemos a subir,
 ![](https://imgur.com/0XPJ8nO)
 
 
+![](<blockquote class="imgur-embed-pub" lang="en" data-id="0XPJ8nO"><a href="//imgur.com/0XPJ8nO">View post on imgur.com</a></blockquote><script async src="//s.imgur.com/min/embed.js" charset="utf-8"></script>)
 
+`<blockquote class="imgur-embed-pub" lang="en" data-id="0XPJ8nO"><a href="//imgur.com/0XPJ8nO">View post on imgur.com</a></blockquote><script async src="//s.imgur.com/min/embed.js" charset="utf-8"></script>`
