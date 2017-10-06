@@ -46,4 +46,11 @@ Ahora, procederemos a configurar el nombre de la tabla, en este caso sería la t
 Procederemos a crear el script, con el botón de CSV to SQL insert.
 
 ![](https://i.imgur.com/ruTawV4.jpg)
+
+Procedemos a copiar el script creado e insertarlo en las intrucciones SQL de la tabla glpi_tickets.
+
+![](https://i.imgur.com/1mh0OG1.jpg)
+
+
+
 ***
