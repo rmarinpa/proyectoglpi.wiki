@@ -18,8 +18,16 @@ Subido a un host.
 Se empezó a documentar.
 
 10/10/2017.
-Se añadieron paginas.
+Se añadieron las siguientes paginas:
 
+
+* Carga Masiva de Datos
+
+* Migración de Data antigua
+
+* Administración de usuarios,perfiles, grupos, y entidades
+
+* Administración de cajones desplegables
 
 
 
