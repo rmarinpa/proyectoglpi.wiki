@@ -9,3 +9,7 @@
 [5.- Carga Masiva de Datos](https://github.com/rmarinpa/proyectoglpi/wiki/Carga-Masiva-de-Datos.)
 
 [6.- Migración de Data antigua](https://github.com/rmarinpa/proyectoglpi/wiki/Migraci%C3%B3n-de-ticketera-antigua-hacia-GLPI.)
+
+[7.- Administración de usuarios,perfiles, grupos, y entidades](https://github.com/rmarinpa/proyectoglpi/wiki/Administraci%C3%B3n-de-usuarios,perfiles,-grupos,-y-entidades)
+
+[8.- Administración de cajones desplegables](https://github.com/rmarinpa/proyectoglpi/wiki/Administraci%C3%B3n-de-cajones-desplegables.)
