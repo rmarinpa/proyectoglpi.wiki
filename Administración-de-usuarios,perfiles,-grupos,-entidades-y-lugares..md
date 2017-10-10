@@ -13,12 +13,13 @@ Este es el formulario de los usuarios.
 
 ![](https://i.imgur.com/AVdCjCN.jpg)
 
+
 > Nota: El perfil, determina la limitación de permisos que puede tener un usuarios, en este caso, crearemos un usuario de tecnico mantención. Los permisos no serán los mismos, que un usuario con perfil de Tienda o Super Administrador.
 
 > Si es el caso, los usuarios pueden ser recursivos. Esto significa, que los usuarios podrán ser utilizado en todo el árbol de la entidad.
 
-
 >Importante: Dado el item anterior de la inserción masiva de datos. Los usuarios no pueden gestionarse masivamente, ya que, la base de datos cuenta con una encriptación especial para GLPI. 
+
 
 ### 2.- Perfiles.
 
@@ -72,4 +73,8 @@ Para acceder a las entidades, vamos a Administración > Entidades
 
 ![](https://i.imgur.com/HvtWoxA.jpg) 
 
+Para agregar una entidad, debemos dirigirnos al botón "+".
 
+![](https://i.imgur.com/0a860A9.jpg)
+
+> Nota: DegasaCL Pertenece a la raíz de las entidades hijas.
