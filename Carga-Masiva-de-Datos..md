@@ -1,0 +1,1 @@
+Para realizar la carga masiva de datos, debemos bajar la estructura de 
