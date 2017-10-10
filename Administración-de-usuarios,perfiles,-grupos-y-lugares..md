@@ -45,3 +45,9 @@ En la pestaña de "Asistencia". Podemos otorgarle los permisos para la modificac
 En el apartado de asociación, debemos seleccionar los activos que queremos que el perfil tenga acceso y poder así, crear incidencias dentro del activo.
 
 ![](https://i.imgur.com/3tJ5wml.jpg)
+
+### 3.- Grupos 
+
+Para acceder a la administración de grupos, debemos dirigirnos a Administración > Grupos.
+
+![](https://i.imgur.com/B6rsAF7.jpg)
