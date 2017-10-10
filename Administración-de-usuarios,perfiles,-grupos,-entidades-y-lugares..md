@@ -60,11 +60,16 @@ Presionamos en "+" para ingresar un nuevo grupo.
 
 ![](https://i.imgur.com/MO6pWBF.jpg)
 
-Esta es el formulario de creación de grupos.
+Este es el formulario de creación de grupos.
 
 ![](https://i.imgur.com/WxgwHWu.jpg)
 
-> 
+### 4.- Entidades.
 
+Para acceder a las entidades, vamos a Administración > Entidades
+
+> Las entidades son grupos de seguridad, a los que el usuario o puede acceder si no pertenezca a el, además las entidades están configuradas en forma de árbol, empezando por la entidad raíz que es la única que se tiene por defecto.
+
+![](https://i.imgur.com/HvtWoxA.jpg) 
 
 
