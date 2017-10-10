@@ -1,2 +1,0 @@
-Wiki Proyecto GLPI Degasa.
-
