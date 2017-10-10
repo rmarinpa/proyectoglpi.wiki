@@ -77,4 +77,14 @@ Para agregar una entidad, debemos dirigirnos al botón "+".
 
 ![](https://i.imgur.com/0a860A9.jpg)
 
+Aquí creamos la nueva entidad y le diremos si está al mismo nivel o debajo de otra entidad, en el caso de la primera entidad que creemos 
+
+![](https://i.imgur.com/xn6KW3p.jpg)
+
+Para entender un poco más, sobre las entidades, está este gráfico. Donde muestra las entidades de Mantención y Tecnología al mismo nivel entre ellas, mientras que las tiendas cuelgan de ellas. Como vemos, ésto es un árbol jerárquico.
+
+En éste árbol jerárquico, los usuarios que pertenecen a una entidad, no puede acceder a la otra a menos que la entidad esté por debajo a la entidad que pertenece y tenga acceso recursivo.
+
 > Nota: DegasaCL Pertenece a la raíz de las entidades hijas.
+
+
