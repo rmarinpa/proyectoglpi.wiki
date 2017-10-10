@@ -18,7 +18,7 @@ Este es el formulario de los usuarios.
 
 > Si es el caso, los usuarios pueden ser recursivos. Esto significa, que los usuarios podrán ser utilizado en todo el árbol de la entidad.
 
->Importante: Dado el item anterior de la inserción masiva de datos. Los usuarios no pueden gestionarse masivamente, ya que, la base de datos cuenta con una encriptación especial para GLPI. 
+>Importante: Dado el item anterior de la inserción masiva de datos. Los usuarios no pueden gestionarse masivamente, ya que, la base de datos cuenta con una encriptación especial para GLPI y sus usuarios. 
 
 
 ### 2.- Perfiles.
