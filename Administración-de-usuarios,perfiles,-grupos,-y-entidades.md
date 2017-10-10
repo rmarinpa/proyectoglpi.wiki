@@ -85,6 +85,6 @@ Para entender un poco más, sobre las entidades, está este gráfico. Donde mues
 
 En éste árbol jerárquico, los usuarios que pertenecen a una entidad, no puede acceder a la otra a menos que la entidad esté por debajo a la entidad que pertenece y tenga acceso recursivo.
 
-> Nota: DegasaCL Pertenece a la raíz de las entidades hijas.
+> Nota: Degasa Pertenece a la raíz de las entidades hijas.
 
 
