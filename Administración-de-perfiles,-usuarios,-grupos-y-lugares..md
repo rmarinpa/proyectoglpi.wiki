@@ -32,3 +32,16 @@ Nos mostrará la primera parte del formulario para la creación del perfil.
 
 > Nota: La interfaz simplificada es una interfaz más restrictiva. Está pensada en usuarios de autorización menos, con menos permisos en la tienda. Por ejemplo una tienda, ya que, solo debe tener acceso a sus activos e incidentes. La interfaz estandar, es la interfaz con todo los modulos que puede tener la aplicación.
 
+Acá veremos como se comporta los usuarios con el perfil que acabamos de crear.
+
+En la pestaña de "Activos" veremos todo los permisos que le podemos otorgar, en esta sección. 
+
+![](https://i.imgur.com/kjEJQLA.jpg)
+
+En la pestaña de "Asistencia". Podemos otorgarle los permisos para la modificación, eliminación o inserción de un ticket.
+
+![](https://i.imgur.com/TPzPes4.jpg)
+
+En el apartado de asociación, debemos seleccionar los activos que queremos que el perfil tenga acceso y poder así, crear incidencias dentro del activo.
+
+![](https://i.imgur.com/3tJ5wml.jpg)
