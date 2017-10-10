@@ -1,3 +1,4 @@
+
 ### 1. Usuarios
 
 Para acceder a los usuarios, debemos dirigirnos a Administración > Usuarios.
@@ -58,4 +59,12 @@ Para acceder a la administración de grupos, debemos dirigirnos a Administració
 Presionamos en "+" para ingresar un nuevo grupo.
 
 ![](https://i.imgur.com/MO6pWBF.jpg)
+
+Esta es el formulario de creación de grupos.
+
+![](https://i.imgur.com/WxgwHWu.jpg)
+
+> 
+
+
 
