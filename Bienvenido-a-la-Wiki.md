@@ -17,9 +17,17 @@ Subido a un host.
 06/10/2017.
 Se empezó a documentar.
 
+
 10/10/2017.
 Se añadieron las siguientes paginas:
 
+* Introducción
+
+* Instalación de GLPI
+
+* Instalación de Plugins
+
+* Fusion Inventory
 
 * Carga Masiva de Datos
 
