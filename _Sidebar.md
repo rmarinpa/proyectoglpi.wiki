@@ -1,4 +1,4 @@
-[1.- Introducción](https://github.com/rmarinpa/proyectoglpi/wiki/Bienvenido.)
+[1.- Introducción](https://github.com/rmarinpa/proyectoglpi/wiki/Bienvenido-a-la-Wiki.)
 
 [2.- Instalación de GLPI](https://github.com/rmarinpa/proyectoglpi/wiki/Instalaci%C3%B3n-de-GLPI.)
 
