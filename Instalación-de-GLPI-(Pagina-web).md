@@ -63,3 +63,10 @@ Como estamos realizando una instalación limpia del sistema, crearemos una nueva
 
 ![](https://i.imgur.com/CSggdxN.jpg)
 
+La base de datos ha sido creada e inicializada para GLPI, pulsamos continuar.
+
+![](https://i.imgur.com/fzNREdD.jpg)
+
+Ha acabado la instalación de GLPI correctamente. Nos muestra una pantalla, con las credenciales iniciales para poder ingresar.
+
+![](https://i.imgur.com/Cp9bV3l.jpg)
