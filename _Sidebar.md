@@ -1,8 +1,12 @@
 [1.- Introducción](https://github.com/rmarinpa/proyectoglpi/wiki/Bienvenido-a-la-Wiki.)
 
-[2.- Instalación de GLPI](https://github.com/rmarinpa/proyectoglpi/wiki/Instalaci%C3%B3n-de-GLPI.)
+2.- Instalación. 
 
-[3.- Instalación de Plugins](https://github.com/rmarinpa/proyectoglpi/wiki/Instalaci%C3%B3n-de-Plugins-GLPI)
+> 2.1.- Instalación de GLPI (Pagina web)
+
+> [2.2.- Instalación de GLPI (Entorno Laboratorio)](https://github.com/rmarinpa/proyectoglpi/wiki/Instalaci%C3%B3n-de-GLPI.)
+
+> [2.3.- Instalación de Plugins](https://github.com/rmarinpa/proyectoglpi/wiki/Instalaci%C3%B3n-de-Plugins-GLPI)
 
 [4.- Fusion Inventory](https://github.com/rmarinpa/proyectoglpi/wiki/Instalaci%C3%B3n-y-uso-de-FusionInventory)
 
