@@ -14,9 +14,6 @@ Subido a un host.
 
 ### Actualizaciones WIKI.
 
-06/10/2017.
-Se empezó a documentar.
-
 
 10/10/2017.
 Se añadieron las siguientes paginas:
