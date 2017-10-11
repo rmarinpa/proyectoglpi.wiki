@@ -2,7 +2,7 @@
 
 2.- Instalación. 
 
-> 2.1.- Instalación de GLPI (Pagina web)
+> [2.1.-Instalación de GLPI (Entorno Web)](https://github.com/rmarinpa/proyectoglpi/wiki/Instalaci%C3%B3n-de-GLPI-(Pagina-web))
 
 > [2.2.- Instalación de GLPI (Entorno Laboratorio)](https://github.com/rmarinpa/proyectoglpi/wiki/Instalaci%C3%B3n-de-GLPI.)
 
