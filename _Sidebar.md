@@ -14,6 +14,8 @@
 
 > [3.2.- Administración de Objetos](https://github.com/rmarinpa/proyectoglpi/wiki/Administraci%C3%B3n-de-Objetos)
 
+> [3.3.- Additionnal fields](https://github.com/rmarinpa/proyectoglpi/wiki/Additionnal-fields)
+
 4.- Migraciones
 
 > [4.1.- Carga Masiva de Datos](https://github.com/rmarinpa/proyectoglpi/wiki/Carga-Masiva-de-Datos.)
