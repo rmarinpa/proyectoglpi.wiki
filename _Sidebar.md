@@ -12,6 +12,8 @@
 
 > [3.1.- Fusion Inventory](https://github.com/rmarinpa/proyectoglpi/wiki/Instalaci%C3%B3n-y-uso-de-FusionInventory)
 
+> Additionnal fields
+
 4.- Migraciones
 
 > [4.1.- Carga Masiva de Datos](https://github.com/rmarinpa/proyectoglpi/wiki/Carga-Masiva-de-Datos.)
