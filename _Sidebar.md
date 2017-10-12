@@ -8,12 +8,18 @@
 
 > [2.3.- Instalación de Plugins](https://github.com/rmarinpa/proyectoglpi/wiki/Instalaci%C3%B3n-de-Plugins-GLPI)
 
-[4.- Fusion Inventory](https://github.com/rmarinpa/proyectoglpi/wiki/Instalaci%C3%B3n-y-uso-de-FusionInventory)
+3.- Plugins
 
-[5.- Carga Masiva de Datos](https://github.com/rmarinpa/proyectoglpi/wiki/Carga-Masiva-de-Datos.)
+> [3.1.- Fusion Inventory](https://github.com/rmarinpa/proyectoglpi/wiki/Instalaci%C3%B3n-y-uso-de-FusionInventory)
 
-[6.- Migración de Data antigua](https://github.com/rmarinpa/proyectoglpi/wiki/Migraci%C3%B3n-de-ticketera-antigua-hacia-GLPI.)
+4.- Migraciones
 
-[7.- Administración de usuarios,perfiles, grupos, y entidades](https://github.com/rmarinpa/proyectoglpi/wiki/Administraci%C3%B3n-de-usuarios,perfiles,-grupos,-y-entidades)
+> [4.1.- Carga Masiva de Datos](https://github.com/rmarinpa/proyectoglpi/wiki/Carga-Masiva-de-Datos.)
 
-[8.- Administración de cajones desplegables](https://github.com/rmarinpa/proyectoglpi/wiki/Administraci%C3%B3n-de-cajones-desplegables.)
+> [4.2.- Migración de Data antigua](https://github.com/rmarinpa/proyectoglpi/wiki/Migraci%C3%B3n-de-ticketera-antigua-hacia-GLPI.)
+
+5.- Configuraciones Generales
+
+> [5.1.- Administración de usuarios,perfiles, grupos, y entidades](https://github.com/rmarinpa/proyectoglpi/wiki/Administraci%C3%B3n-de-usuarios,perfiles,-grupos,-y-entidades)
+
+> [5.2.- Administración de cajones desplegables](https://github.com/rmarinpa/proyectoglpi/wiki/Administraci%C3%B3n-de-cajones-desplegables.)
