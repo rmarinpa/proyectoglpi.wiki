@@ -34,6 +34,17 @@ Se añadieron las siguientes paginas:
 
 * Administración de cajones desplegables
 
+11/10/2017.
+
+* Se corrigieron errores en el codigo del sidebar
+
+12/10/2017
+
+Se añadieron las siguientes paginas: 
+
+* Administración de Objetos
+* Additionnal fields
+
 
 
 
