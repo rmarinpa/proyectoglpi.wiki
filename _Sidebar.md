@@ -12,7 +12,7 @@
 
 > [3.1.- Fusion Inventory](https://github.com/rmarinpa/proyectoglpi/wiki/Instalaci%C3%B3n-y-uso-de-FusionInventory)
 
-> Additionnal fields
+> [3.2.- Administración de Objetos](https://github.com/rmarinpa/proyectoglpi/wiki/Administraci%C3%B3n-de-Objetos)
 
 4.- Migraciones
 
