@@ -1,1 +1,1 @@
-A
+Para acceder al plugin, debemos dirigirnos al menú Configuración > Additionnal fields.
