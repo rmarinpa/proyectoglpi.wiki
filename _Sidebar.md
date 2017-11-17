@@ -10,7 +10,7 @@
 
 3.- Plugins
 
-> [3.1.- Fusion Inventory](https://github.com/rmarinpa/proyectoglpi/wiki/Instalaci%C3%B3n-y-uso-de-FusionInventory)
+> [3.1.- Fusion Inventory](https://github.com/rmarinpa/proyectoglpi/wiki/Instalaci%C3%B3n-FusionInventory)
 
 > [3.2.- Administración de Objetos](https://github.com/rmarinpa/proyectoglpi/wiki/Administraci%C3%B3n-de-Objetos)
 
