@@ -38,3 +38,7 @@ Copiamos el script generado. Exceptuando la creación de la tabla de Base de Dat
 Insertamos el script en la base de datos
 
 ![](https://i.imgur.com/sJTh30g.jpg)
+
+Las plantillas de tipos de objetos se encuentran acá: 
+
+https://drive.google.com/open?id=1zT3O8jI-oEBr0w55SkyPua7jqEm7tuul
