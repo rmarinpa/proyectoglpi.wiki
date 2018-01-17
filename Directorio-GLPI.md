@@ -1,6 +1,11 @@
-
-***
-
+La estructura de GLPI una vez instalada está compuesta por una seria de directorios en
+donde de manera organizada se encuentran los ficheros php que permiten generar las
+vistas que observa el usuario desde el navegador web, clases del modelo orientado a
+objetos, ficheros de rótulos dependiendo del lenguaje o idioma configurado para utilizar
+la aplicación, librerías externas que permiten funciones complementarias fabricadas por
+terceros, plugins que permiten mejorar y actualizar el software y un contenedor de
+documentos que genera la aplicación como soporte de documentos anexos a las
+incidencias que se registran a través del sistema.
 
 ![](https://i.imgur.com/1HFnB7c.jpg)
 
