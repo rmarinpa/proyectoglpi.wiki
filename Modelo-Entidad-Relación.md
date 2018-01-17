@@ -4,3 +4,4 @@ Modelo entidad relación Usuarios:
 
 Modelo Base de Datos Tickets:
 
+![](https://i.imgur.com/AvNXJ1k.jpg)
