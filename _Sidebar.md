@@ -28,5 +28,5 @@
 
 6.- Estructura GLPI
 
-[Directorio GLPI](https://github.com/rmarinpa/proyectoglpi/wiki/Directorio-GLPI)
+> [6.1.- Directorio GLPI](https://github.com/rmarinpa/proyectoglpi/wiki/Directorio-GLPI)
 
