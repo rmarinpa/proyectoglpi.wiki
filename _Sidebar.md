@@ -25,3 +25,8 @@
 > [5.1.- Administración de usuarios,perfiles, grupos, y entidades](https://github.com/rmarinpa/proyectoglpi/wiki/Administraci%C3%B3n-de-usuarios,perfiles,-grupos,-y-entidades)
 
 > [5.2.- Administración de cajones desplegables](https://github.com/rmarinpa/proyectoglpi/wiki/Administraci%C3%B3n-de-cajones-desplegables.)
+
+6.- Estructura GLPI
+
+[Directorio GLPI](https://github.com/rmarinpa/proyectoglpi/wiki/Directorio-GLPI)
+
