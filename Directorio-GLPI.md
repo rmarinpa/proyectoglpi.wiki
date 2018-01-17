@@ -1,4 +1,6 @@
-> Nota:El directorio GLPI, se encuentra en inventariochileold.degasa.cl
+> Nota: El directorio GLPI, se encuentra en inventariochileold.degasa.cl
+
+
 
 front/: En este directorio se encuentran los ficheros php que se encargan de
 generar dinámicamente el despliegue de formularios y vistas de GLPI.
