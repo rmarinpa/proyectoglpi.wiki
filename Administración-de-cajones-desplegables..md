@@ -2,3 +2,4 @@ Para nosotros poder administrar los distintos cajones desplegables que GLPI disp
 
 ![](https://i.imgur.com/WwffWO8.jpg)
 
+![](https://i.imgur.com/HYQStiO.jpg)
