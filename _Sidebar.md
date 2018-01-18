@@ -30,3 +30,6 @@
 
 > [6.1.- Directorio GLPI](https://github.com/rmarinpa/proyectoglpi/wiki/Directorio-GLPI)
 
+7.- Funciones VPS
+
+> [7.1.- Respaldo Base de Datos](https://github.com/rmarinpa/proyectoglpi/wiki/Respaldo-de-Base-de-Datos.)
